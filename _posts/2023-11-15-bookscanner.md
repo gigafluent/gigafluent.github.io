@@ -9,5 +9,5 @@ tags: JavaScript AngularJS Sass Grunt
 featured_image: '/img/posts/bookscanner-screens-2x.png'
 appstore_link: 'https://apps.apple.com/us/app/book-scanner-ocr-text/id6468075372'
 description:
-    - Scan books and documents and let ChatGPT proofread to eliminate those annoying OCR spelling errors. OCR is done on the fly, making scanning multiple pages a breeze.
+    - Scan book pages and handwritten notes, and let GPT-6 proofread the text. It fixes recognition errors and rejoins broken lines, so you get clean text you can paste straight into your work. Tap once per page and keep turning; every page joins the same text.
 ---
