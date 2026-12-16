@@ -18,7 +18,7 @@ name: "Vlad Grigorov"
 email: 'vlad@gigafluent.com'
 profile_image: '/img/profile.png'
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://gigafluent.github.io/" # the base hostname & protocol for your site, e.g. https://example.com
+url: "https://www.gigafluent.com" # the base hostname & protocol for your site, e.g. https://example.com
 twitter_username: 'gigafluent1'
 github_username: 'gigafluent'
 stackoverflow_userid: '22764'
@@ -55,6 +55,7 @@ collections:
 # theme: phantom # Uncomment once published to RubyGems
 plugins:
   - jekyll-paginate
+  - jekyll-sitemap
 
 ############################################################
 # Site configuration for the Jekyll 3 Pagination Gem
@@ -122,7 +123,6 @@ pagination:
 ### Phantom settings
 footer_text: '© 2027 Gigafluent Ltd.'
 admin_name: 'Gigafluent Ltd.'
-google_analytics: "UA-9999999-99" # Update with your own tracking ID
 enable_contact: false
 
 #### Phantom Navigation menu
@@ -131,3 +131,9 @@ nav_item:
   - { url: '/', text: 'Home' }
   - { url: '/#work', text: 'Work' }
   - { url: '/#apps', text: 'Apps' }
+
+defaults:
+  - scope:
+      type: posts
+    values:
+      sitemap: false

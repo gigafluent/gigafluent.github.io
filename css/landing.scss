@@ -1,0 +1,132 @@
+---
+---
+
+$purple: #521b92;
+$ink: #1d1d1f;
+$muted: #6e6e73;
+$line: #e5e5ea;
+$wide: 52rem;
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: $ink;
+  background: #fff;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+a { color: $purple; }
+
+img { max-width: 100%; height: auto; }
+
+.landing-nav {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid $line;
+  font-weight: 600;
+
+  a { color: $ink; text-decoration: none; }
+}
+
+.landing {
+  max-width: $wide;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+section {
+  padding: 3rem 0;
+  border-bottom: 1px solid $line;
+
+  &:last-child { border-bottom: 0; }
+}
+
+h1, h2, h3 { line-height: 1.2; margin: 0 0 0.75rem; }
+
+h1 { font-size: 2.25rem; }
+h2 { font-size: 1.625rem; }
+h3 { font-size: 1.0625rem; margin-top: 1.5rem; }
+
+p { margin: 0 0 1rem; }
+
+.landing-shot {
+  display: block;
+  width: 15rem;
+  margin: 0 auto;
+  border-radius: 1.25rem;
+  box-shadow: 0 0.5rem 2rem rgba($purple, 0.2);
+}
+
+.landing-hero,
+.landing-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+  align-items: center;
+}
+
+.landing-icon {
+  border-radius: 22%;
+  margin-bottom: 1rem;
+}
+
+.landing-lead {
+  font-size: 1.25rem;
+  color: $muted;
+}
+
+.landing-badge {
+  display: inline-block;
+  margin-top: 0.5rem;
+
+  img { display: block; height: 3.375rem; width: auto; }
+}
+
+.landing-steps ol {
+  margin: 0;
+  padding-left: 1.25rem;
+
+  li { margin-bottom: 0.75rem; padding-left: 0.25rem; }
+  li::marker { color: $purple; font-weight: 700; }
+}
+
+.landing-faq p { color: $muted; }
+
+.landing-closing { text-align: center; }
+
+.landing-footer {
+  border-top: 1px solid $line;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  font-size: 0.9375rem;
+  color: $muted;
+
+  a { color: $muted; }
+}
+
+.landing-languages {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.25rem;
+  margin-bottom: 1rem;
+
+  a[aria-current="page"] { color: $ink; font-weight: 600; text-decoration: none; }
+}
+
+@media (min-width: 48rem) {
+  .landing-hero { grid-template-columns: 1fr 15rem; padding-top: 4rem; }
+  .landing-feature { grid-template-columns: 15rem 1fr; gap: 3rem; }
+  .landing-feature:nth-of-type(odd) {
+    grid-template-columns: 1fr 15rem;
+
+    .landing-shot { order: 2; }
+  }
+  h1 { font-size: 2.75rem; }
+}

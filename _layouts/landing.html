@@ -1,0 +1,48 @@
+{%- assign bs = site.data.bookscanner -%}
+<!doctype html>
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }}</title>
+  <meta name="description" content="{{ page.description }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {%- for p in bs.pages %}
+  <link rel="alternate" hreflang="{{ p.lang }}" href="{{ p.url | absolute_url }}">
+  {%- endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ bs.x_default | absolute_url }}">
+
+  <meta name="apple-itunes-app" content="app-id={{ bs.app_id }}, affiliate-data=pt={{ bs.provider_token }}&ct={{ bs.campaign }}&mt=8">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ page.title }}">
+  <meta property="og:description" content="{{ page.description }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ page.og_image | absolute_url }}">
+  <meta property="og:locale" content="{{ page.og_locale }}">
+
+  <link rel="icon" href="{{ '/img/favicon.png' | relative_url }}">
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/css/landing.css' | relative_url }}">
+</head>
+<body>
+
+  <header class="landing-nav">
+    <a href="{{ '/' | relative_url }}">{{ site.admin_name }}</a>
+  </header>
+
+  <main class="landing">
+    {{ content }}
+  </main>
+
+  <footer class="landing-footer">
+    <nav class="landing-languages" aria-label="Languages">
+      {%- for p in bs.pages %}
+      <a href="{{ p.url | relative_url }}" hreflang="{{ p.lang }}" lang="{{ p.lang }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.label }}</a>
+      {%- endfor %}
+    </nav>
+    <p><a href="{{ '/' | relative_url }}">{{ site.footer_text }}</a></p>
+  </footer>
+
+</body>
+</html>

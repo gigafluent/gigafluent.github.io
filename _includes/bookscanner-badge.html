@@ -1,0 +1,4 @@
+{%- assign bs = site.data.bookscanner -%}
+<a class="landing-badge" href="https://apps.apple.com/app/apple-store/id{{ bs.app_id }}?pt={{ bs.provider_token }}&amp;ct={{ bs.campaign }}&amp;mt=8">
+  <img src="{{ page.badge | relative_url }}" alt="{{ page.badge_alt }}" height="54">
+</a>
