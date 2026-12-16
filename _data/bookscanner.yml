@@ -4,9 +4,18 @@ campaign: web-pages
 x_default: /
 
 pages:
+  - lang: cs
+    label: Čeština
+    url: /cs/obrazek-na-text/
+  - lang: hu
+    label: Magyar
+    url: /hu/kepbol-szoveg/
   - lang: "no"
     label: Norsk
     url: /no/bilde-til-tekst/
+  - lang: sk
+    label: Slovenčina
+    url: /sk/text-z-fotky/
   - lang: sv
     label: Svenska
     url: /sv/bild-till-text/

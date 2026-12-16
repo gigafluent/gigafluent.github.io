@@ -47,7 +47,7 @@ section {
   &:last-child { border-bottom: 0; }
 }
 
-h1, h2, h3 { line-height: 1.2; margin: 0 0 0.75rem; }
+h1, h2, h3 { line-height: 1.2; margin: 0 0 0.75rem; hyphens: manual; }
 
 h1 { font-size: 2.25rem; }
 h2 { font-size: 1.625rem; }
@@ -130,3 +130,5 @@ p { margin: 0 0 1rem; }
   }
   h1 { font-size: 2.75rem; }
 }
+
+.nowrap { white-space: nowrap; }
