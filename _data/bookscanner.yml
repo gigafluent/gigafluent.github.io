@@ -4,6 +4,9 @@ campaign: web-pages
 x_default: /
 
 pages:
+  - lang: bg
+    label: Български
+    url: /bg/tekst-ot-snimka/
   - lang: cs
     label: Čeština
     url: /cs/obrazek-na-text/
