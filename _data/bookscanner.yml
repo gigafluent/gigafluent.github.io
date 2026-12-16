@@ -4,6 +4,9 @@ campaign: web-pages
 x_default: /
 
 pages:
+  - lang: "no"
+    label: Norsk
+    url: /no/bilde-til-tekst/
   - lang: sv
     label: Svenska
     url: /sv/bild-till-text/
