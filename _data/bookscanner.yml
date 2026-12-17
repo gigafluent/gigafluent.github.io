@@ -1,9 +1,12 @@
 app_id: "6468075372"
 provider_token: "126654864"
 campaign: web-pages
-x_default: /
+x_default: /en/image-to-text/
 
 pages:
+  - lang: en
+    label: English
+    url: /en/image-to-text/
   - lang: bg
     label: Български
     url: /bg/tekst-ot-snimka/
